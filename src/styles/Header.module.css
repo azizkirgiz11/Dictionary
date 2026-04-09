@@ -1,0 +1,83 @@
+.header {
+  background: white;
+  border-radius: 25px;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin: 20px 20px 20px 20px;
+  margin-bottom: 0;
+}
+
+.logoLink {
+  text-decoration: none;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoTitle {
+  margin: 0;
+  font-size: 30px;
+  color: #2f2fa2;
+}
+
+.logoSubtitle {
+  margin: 0;
+  font-size: 20px;
+  color: gray;
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  background: transparent;
+  color: #333;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navItem:hover {
+  background: #eef0ff;
+  color: #5b3df5;
+}
+
+.navItem.active {
+  background: #eef0ff;
+  color: #5b3df5;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(107, 76, 255, 0.15);
+}
+
+.loginBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #6c4cff, #5b3df5);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 20px;
+}
+
+.loginBtn:hover {
+  background: linear-gradient(135deg, #5b3df5, #4b2be0);
+}

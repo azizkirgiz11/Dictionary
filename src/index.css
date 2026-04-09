@@ -1,3 +1,7 @@
+body{
+  background: linear-gradient(135deg, #e6ebff, #f6e9ff);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
 *{
   box-sizing: border-box;
   margin: 0;
