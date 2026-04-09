@@ -5,21 +5,21 @@ import styles from '../styles/Group.module.css'
 const Group = () => {
   const teamMembers = [
     {
-      name: "Алексей Иванов",
+      name: "Мамбетов Азиз",
       role: "Ведущий разработчик",
       description: "Специалист по React и Node.js. Создает надежные и масштабируемые веб-приложения.",
       icon: <Code size={40} color="#5b3df5" />,
       skills: ["React", "Node.js", "MongoDB", "TypeScript"]
     },
     {
-      name: "Мария Петрова",
+      name: "Тилеков Али Ахмед",
       role: "UI/UX Дизайнер",
       description: "Создает красивые и интуитивные пользовательские интерфейсы. Фокус на пользовательском опыте.",
       icon: <Palette size={40} color="#5b3df5" />,
       skills: ["Figma", "Adobe XD", "CSS", "Prototyping"]
     },
     {
-      name: "Дмитрий Сидоров",
+      name: "Жумгалбеова Арууке",
       role: "Фронтенд разработчик",
       description: "Специализируется на создании современных веб-интерфейсов с использованием последних технологий.",
       icon: <Globe size={40} color="#5b3df5" />,
