@@ -16,7 +16,7 @@ const Home = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const API_KEY = "".trim();
+  const API_KEY = "dict.1.1.20260409T073729Z.6b5f996e8b1d7560.93f8ad20e6515ef819082caa5fe5b6a98ab3b12c".trim();
 
   const cards = [
     { icon: <Star size={40} color="#fbbf24" />, title: "Избранные слова" , text: "Вы можете добавить список ваших любимых слов и их значений, слов, которые вы считаете значимыми или которые пытаетесь выучить." },
@@ -56,11 +56,9 @@ const Home = () => {
     const favorites = localStorage.getItem('favoriteWords');
     let favoriteWords = favorites ? JSON.parse(favorites) : [];
     
-    // Zaten favorilerde varsa ekleme
     const alreadyExists = favoriteWords.some(item => item.word === wordData.word);
     if (alreadyExists) return;
     
-    // Yeni favoriyi ekle
     favoriteWords.push({
       ...wordData,
       dateAdded: new Date().toISOString()
