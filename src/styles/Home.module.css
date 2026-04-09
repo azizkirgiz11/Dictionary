@@ -1,0 +1,265 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e6ebff, #f6e9ff);
+  padding: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainContent {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.heroTitle {
+  font-size: 55px;
+  color: #2f2fa2;
+  margin: 0;
+}
+
+.heroSubtitle {
+  color: gray;
+  margin-top: 10px;
+}
+
+.searchContainer {
+  margin: 50px auto;
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 50px;
+  padding: 5px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.07);
+}
+
+.searchIconWrapper {
+  padding: 0 15px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 18px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  border-radius: 50px;
+}
+
+.searchBtn {
+  padding: 15px 35px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #6c4cff, #5b3df5);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.searchBtn:hover {
+  background: linear-gradient(135deg, #5b3df5, #6c4cff);
+}
+
+.resultsArea {
+  width: 100%;
+  max-width: 750px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.resultCard {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.wordHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.wordInfo {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex: 1;
+}
+
+.wordTitle {
+  font-size: 28px;
+  margin: 0;
+  color: #111;
+}
+
+.favoriteBtn {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  border: none;
+  border-radius: 10px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.favoriteBtn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  transform: scale(1.1);
+}
+
+.transcription {
+  color: #888;
+  font-family: monospace;
+  font-size: 18px;
+}
+
+.posTag {
+  color: #5b3df5;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: #eef0ff;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.meaningBlock {
+  margin-bottom: 20px;
+}
+
+.mainTr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  color: #333;
+}
+
+.gender {
+  font-size: 14px;
+  color: #999;
+  font-style: italic;
+}
+
+.detailText {
+  margin: 8px 0 0 25px;
+  font-size: 15px;
+  color: #555;
+}
+
+.label {
+  font-weight: 600;
+  color: #777;
+}
+
+.exampleBox {
+  margin: 12px 0 0 25px;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid #5b3df5;
+}
+
+.exLine {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.errorMsg {
+  color: #d9534f;
+  background: #fdf7f7;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.cardsGrid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 70px;
+}
+
+.card {
+  width: 260px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.quotesSection {
+  margin-top: 80px;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quoteCard {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 650px;
+  margin-inline: auto;
+  transition: 0.4s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.quoteCard:hover {
+  transform: scale(1.02);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+.quoteText {
+  font-style: italic;
+  color: #555;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.quoteAuthor {
+  color: #5b3df5;
+  font-weight: 500;
+  margin: 0;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.yandexFooter {
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.yandexFooter a {
+  color: #999;
+  text-decoration: none;
+}
